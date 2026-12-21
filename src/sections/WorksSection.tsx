@@ -90,6 +90,13 @@ const carPosters = [
   { id: 77, src: '/images/supra a3.jpg', title: 'Toyota Supra MK5', category: 'Poster Design' },
   { id: 78, src: '/images/BMW M340i.jpg', title: 'BMW M340i', category: 'Poster Design' },
   { id: 79, src: '/images/Porsche 911.jpg', title: 'Porsche 911', category: 'Poster Design' },
+      { id: 80, src: '/images/portfolio/ferrari la ferrari.jpg', title: 'Ferrari LaFerrari', category: 'Poster Design' },
+  { id: 81, src: '/images/portfolio/honda nsx.jpg', title: 'Honda NSX (NA1)', category: 'Poster Design' },
+  { id: 82, src: '/images/portfolio/mazda rx7.jpg', title: 'Mazda RX-7 (FD)', category: 'Poster Design' },
+  { id: 83, src: '/images/portfolio/mitsubishi lancer evolution 4.jpg', title: 'Mitsubishi Lancer Evolution IV', category: 'Poster Design' },
+  { id: 84, src: '/images/portfolio/nissan gtr nismo r35.jpg', title: 'Nissan GT-R NISMO (R35)', category: 'Poster Design' },
+  { id: 85, src: '/images/portfolio/porsche 918 spyder.jpg', title: 'Porsche 918 Spyder', category: 'Poster Design' },
+  { id: 86, src: '/images/portfolio/subaru impreza wrx sti.jpg', title: 'Subaru Impreza WRX STI', category: 'Poster Design' },
 ];
 
 const WorksSection = () => {
